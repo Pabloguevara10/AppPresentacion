@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart' show IconData, Color;
 
-// (Para manejar la navegación)
-
+// Me guie de la clase para manejar la navegación
 class MenuOption {
   final String route;
   final String name;

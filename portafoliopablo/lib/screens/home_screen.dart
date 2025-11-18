@@ -6,7 +6,7 @@ import 'package:portafoliopablo/widgets/custom_home_button.dart';
 class HomeScreen extends StatelessWidget {
   const HomeScreen({super.key});
 
-  // URL de una imagen genérica estilo "Mii" de Nintendo
+  // coloco URl del avatar
   final String avatarUrl = 'https://cdn.miiwiki.org/8/85/Default_Male_Mii.png';
 
   @override

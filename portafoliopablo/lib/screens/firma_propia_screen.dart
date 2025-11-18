@@ -4,7 +4,7 @@ import 'package:portafoliopablo/designer/designer.dart';
 class FirmaPropiaScreen extends StatelessWidget {
   const FirmaPropiaScreen({super.key});
 
-  final String myAvatarUrl = ' ';
+  final String myAvatarUrl = 'https://static.abc.es/media/historia/2020/11/14/pablo-policia-ka2--220x220@abc-kPRE--1248x698@abc.jpg';
 
   @override
   Widget build(BuildContext context) {
