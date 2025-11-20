@@ -7,7 +7,7 @@ class HomeScreen extends StatelessWidget {
   const HomeScreen({super.key});
 
   // coloco URl del avatar
-  final String avatarUrl = 'https://cdn.miiwiki.org/8/85/Default_Male_Mii.png';
+  final String avatarUrl = 'https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Nintendo_Switch_2_logo.svg/1024px-Nintendo_Switch_2_logo.svg.png';
 
   @override
   Widget build(BuildContext context) {

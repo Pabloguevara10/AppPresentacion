@@ -2,8 +2,6 @@ import 'package:flutter/material.dart';
 import 'package:portafoliopablo/routes/app_routes.dart';
 import 'package:portafoliopablo/widgets/custom_home_button.dart';
 
-// (Esta pantalla reemplaza la antigua AboutScreen)
-
 class SobreMiMenuScreen extends StatelessWidget {
   const SobreMiMenuScreen({super.key});
 
